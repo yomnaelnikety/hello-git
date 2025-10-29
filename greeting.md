@@ -1,1 +1,1 @@
-Hello! This is a short greeting paragraph.
+Hello Christy! Excited to collaborate on this repo.
